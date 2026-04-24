@@ -1,0 +1,18 @@
+{
+  "bank_name": "Example Bank Ltd.",
+  "period": "Q1 FY26",
+  "previous_period": "Q4 FY25",
+  "currency": "INR Crore",
+  "current": {
+    "total_loans": 125000,
+    "total_deposits": 150000,
+    "npa": 4375,
+    "casa": 63000
+  },
+  "previous": {
+    "total_loans": 118000,
+    "total_deposits": 142000,
+    "npa": 3540,
+    "casa": 60000
+  }
+}
